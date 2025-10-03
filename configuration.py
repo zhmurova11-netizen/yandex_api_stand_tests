@@ -1,0 +1,5 @@
+URL_SERVICE = "https://cfe1444d-9212-4607-a45a-2a99e09b62a7.serverhub.praktikum-services.ru"
+DOC_PATH = "/docs/" 
+USERS_TABLE_PATH = "/api/db/resources/user_model.csv"
+CREATE_USER_PATH = "/api/v1/users/"
+PRODUCTS_KITS_PATH = "/api/v1/products/kits/"
